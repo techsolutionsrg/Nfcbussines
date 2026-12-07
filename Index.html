@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TapCard Pro | Cartões NFC & QR Code para Avaliações Google, Pix e Redes</title>
+  <meta name="description" content="Aumente suas avaliações 5 estrelas no Google, seguidores no Instagram e pagamentos Pix com um toque. Cartões físicos NFC + QR Code sem mensalidade.">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="TapCard Pro | Cartões NFC Inteligentes para Negócios">
+  <meta property="og:description" content="Transforme clientes satisfeitos em avaliações 5 estrelas no Google com apenas uma aproximação.">
+  <meta property="og:type" content="website">
+
+  <!-- Tipografia Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- SEO Estruturado JSON-LD B2B/Produto -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Cartão Inteligente NFC + QR Code Personalizado",
+    "description": "Cartão físico em PVC de alta durabilidade com tecnologia NFC e QR Code para Avaliação no Google, WhatsApp, Instagram e Pagamento Pix.",
+    "brand": {
+      "@type": "Brand",
+      "name": "TapCard Pro"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "BRL",
+      "lowPrice": "15.00",
+      "highPrice": "24.00",
+      "offerCount": "9"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Web Component: Cabeçalho Global -->
+  <app-header></app-header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero reveal" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Tecnologia NFC + QR Code • Sem Mensalidade</span>
+          <h1 id="hero-title">Aproxime o celular e multiplique suas <span>avaliações 5 estrelas</span> no Google.</h1>
+          <p class="hero-subtitle">
+            Elimine a fricção no balcão. Seus clientes avaliam sua empresa no Google, chamam no WhatsApp, seguem no Instagram ou pagam via Pix em menos de 3 segundos.
+          </p>
+          <div class="hero-actions">
+            <a href="#simulador" class="btn btn-primary">Montar Meu Combo</a>
+            <a href="#modelos" class="btn btn-secondary">Ver Modelos</a>
+          </div>
+          <ul class="hero-trust" aria-label="Diferenciais">
+            <li>✓ Compatível com iOS e Android</li>
+            <li>✓ Não precisa de aplicativo</li>
+            <li>✓ Alta durabilidade</li>
+          </ul>
+        </div>
+
+        <!-- Preview Interativo 3D Simulado do Cartão -->
+        <div class="hero-visual">
+          <div class="nfc-showcase-card" id="hero-card-preview" data-active-type="google">
+            <div class="card-top-bar">
+              <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              <p class="card-headline" id="preview-headline">AGRADECERÍAMOS SUA AVALIAÇÃO NO GOOGLE!</p>
+            </div>
+            <div class="card-body-area">
+              <div class="card-brand-icon" id="preview-icon">G</div>
+              <div class="nfc-waves" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <p class="card-footer-text" id="preview-cta">Aproxime avaliar sua experiência</p>
+            </div>
+          </div>
+          <div class="preview-switcher" role="group" aria-label="Alternar visualização do cartão">
+            <button type="button" class="switch-pill active" data-action="preview-card" data-type="google">Google</button>
+            <button type="button" class="switch-pill" data-action="preview-card" data-type="whatsapp">WhatsApp</button>
+            <button type="button" class="switch-pill" data-action="preview-card" data-type="instagram">Instagram</button>
+            <button type="button" class="switch-pill" data-action="preview-card" data-type="pix">Pix</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO GRID: CATÁLOGO DE SOLUÇÕES -->
+    <section id="modelos" class="section reveal" aria-labelledby="modelos-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Ecossistema Completo</span>
+          <h2 id="modelos-title">Um cartão para cada ponto de contato do seu negócio</h2>
+          <p>Escolha um modelo único ou misture diferentes funções dentro do mesmo combo promocional.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card Google (Destaque) -->
+          <article class="bento-card bento-featured card-google" data-product="Avaliação Google" data-features="Link direto para 5 estrelas|Suporte de mesa incluso|Aumenta ranking local no Maps">
+            <div class="bento-header">
+              <span class="tag tag-blue">Mais Vendido</span>
+              <span class="nfc-badge">NFC + QR</span>
+            </div>
+            <h3>Avaliação Google Meu Negócio</h3>
+            <p>Leve o cliente direto para a tela de avaliação 5 estrelas enquanto a experiência ainda está fresca na memória.</p>
+            <div class="mock-mini-card theme-blue">
+              <div class="mini-stars">★★★★★</div>
+              <strong>AVALIAÇÃO NO GOOGLE!</strong>
+              <span class="mini-nfc">))) NFC</span>
+            </div>
+            <button type="button" class="btn btn-outline-dark" data-action="select-model" data-model="Avaliação Google">
+              Selecionar Modelo
+            </button>
+          </article>
+
+          <!-- Card WhatsApp -->
+          <article class="bento-card card-whatsapp" data-product="WhatsApp Direto" data-features="Abre conversa sem salvar número|Mensagem pré-definida|Ideal para pós-venda e delivery">
+            <div class="bento-header">
+              <span class="tag tag-green">Atendimento</span>
+              <span class="nfc-badge">NFC + QR</span>
+            </div>
+            <h3>Fale Conosco no WhatsApp</h3>
+            <p>Inicie atendimentos instantâneos, agendamentos ou suporte sem o cliente precisar digitar seu telefone.</p>
+            <div class="mock-mini-card theme-green">
+              <strong>FALE CONOSCO NO WHATSAPP!</strong>
+              <span class="mini-qr">[ QR CODE ]</span>
+            </div>
+            <button type="button" class="btn btn-outline-dark" data-action="select-model" data-model="WhatsApp Direto">
+              Selecionar Modelo
+            </button>
+          </article>
+
+          <!-- Card Instagram -->
+          <article class="bento-card card-instagram" data-product="Instagram Oficial" data-features="Abertura direta no app|Acabamento Black Fosco|Conversão rápida de seguidores">
+            <div class="bento-header">
+              <span class="tag tag-dark">Social</span>
+              <span class="nfc-badge">NFC + QR</span>
+            </div>
+            <h3>Siga-nos no Instagram</h3>
+            <p>Design Black Premium com borda gradiente para transformar visitantes da loja física em seguidores reais.</p>
+            <div class="mock-mini-card theme-insta">
+              <strong>SIGA-NOS NO INSTAGRAM!</strong>
+              <span class="mini-qr">[ QR CODE ]</span>
+            </div>
+            <button type="button" class="btn btn-outline-dark" data-action="select-model" data-model="Instagram Oficial">
+              Selecionar Modelo
+            </button>
+          </article>
+
+          <!-- Card Pix -->
+          <article class="bento-card card-pix" data-product="Pagamento Pix" data-features="Chave Pix gravada no chip NFC|QR Code de alta leitura|Agilidade no caixa">
+            <div class="bento-header">
+              <span class="tag tag-teal">Checkout</span>
+              <span class="nfc-badge">NFC + QR</span>
+            </div>
+            <h3>Pague com Pix</h3>
+            <p>Acabe com erros de digitação de chave no balcão. O cliente aponta a câmera ou aproxima e paga na hora.</p>
+            <div class="mock-mini-card theme-pix">
+              <strong>PAGUE COM PIX!</strong>
+              <span class="mini-qr">[ QR CODE ]</span>
+            </div>
+            <button type="button" class="btn btn-outline-dark" data-action="select-model" data-model="Pagamento Pix">
+              Selecionar Modelo
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULADOR INTERATIVO DE COMBOS PROGRESSIVOS -->
+    <section id="simulador" class="section section-alt reveal" aria-labelledby="simulador-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Tabela Progressiva</span>
+          <h2 id="simulador-title">Simule seu Combo e economize no atacado</h2>
+          <p>Quanto maior o volume de cartões para suas mesas, balcões ou equipe, menor o valor unitário.</p>
+        </div>
+
+        <div class="simulator-wrapper">
+          <!-- Controles do Simulador -->
+          <div class="simulator-controls">
+            <div class="control-group">
+              <label for="combo-range" class="control-label">
+                Quantidade de Cartões: <strong id="selected-qty-label">10 unidades</strong>
+              </label>
+              <input type="range" id="combo-range" min="0" max="8" step="1" value="0" aria-label="Selecionar quantidade do combo">
+              <div class="range-ticks" aria-hidden="true">
+                <span>10</span>
+                <span>20</span>
+                <span>30</span>
+                <span>40</span>
+                <span>50</span>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">Modelo Principal do Pedido:</span>
+              <div class="model-selector-grid" id="model-pills">
+                <button type="button" class="model-chip active" data-action="choose-order-model" data-value="Kit Misto (Google + Insta + Whats + Pix)">Kit Misto</button>
+                <button type="button" class="model-chip" data-action="choose-order-model" data-value="Avaliação Google">Avaliação Google</button>
+                <button type="button" class="model-chip" data-action="choose-order-model" data-value="WhatsApp Direto">WhatsApp</button>
+                <button type="button" class="model-chip" data-action="choose-order-model" data-value="Instagram Oficial">Instagram</button>
+                <button type="button" class="model-chip" data-action="choose-order-model" data-value="Pagamento Pix">Pix</button>
+              </div>
+            </div>
+
+            <!-- Tabela Resumo Rápido -->
+            <div class="mini-table-container">
+              <table class="pricing-table" aria-label="Tabela progressiva de combos">
+                <thead>
+                  <tr>
+                    <th>Combo</th>
+                    <th>Unitário</th>
+                    <th>Total do Pacote</th>
+                  </tr>
+                </thead>
+                <tbody id="pricing-table-body">
+                  <!-- Preenchido dinamicamente pelo script.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Resumo do Pedido / Checkout Rápido -->
+          <aside class="simulator-summary" aria-label="Resumo do orçamento">
+            <div class="summary-card">
+              <span class="summary-badge" id="discount-badge">Tabela Atacado Ativa</span>
+              <h3>Resumo do seu Pedido</h3>
+              
+              <div class="summary-line">
+                <span>Pacote Selecionado</span>
+                <strong id="summary-combo-name">Combo 10</strong>
+              </div>
+              <div class="summary-line">
+                <span>Modelo</span>
+                <strong id="summary-model-name">Kit Misto</strong>
+              </div>
+              <div class="summary-line">
+                <span>Valor por Unidade</span>
+                <strong id="summary-unit-price">R$ 24,00</strong>
+              </div>
+              
+              <hr class="summary-divider">
+              
+              <div class="summary-total">
+                <span>Investimento Total</span>
+                <strong id="summary-total-price">R$ 240,00</strong>
+              </div>
+              <p class="summary-note">Gravação dos seus links oficiais inclusa antes do envio.</p>
+
+              <button type="button" class="btn btn-primary btn-full" data-action="open-checkout">
+                Finalizar Pedido de Teste
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="section reveal" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Simples e Rápido</span>
+          <h2 id="steps-title">Pronto para usar assim que chegar na sua loja</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Escolha os modelos e quantidades</h3>
+            <p>Defina quantos cartões deseja para balcões, mesas ou entregadores.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Envie seus links e chaves</h3>
+            <p>Nós configuramos o chip NFC e geramos o QR Code exclusivo de cada cartão.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Aproxime e converta</h3>
+            <p>Basta encostar o celular no cartão ou apontar a câmera para abrir na hora.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE CHECKOUT / ENVIO DE LINKS -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Configurar Personalização NFC</h3>
+        <button type="button" class="modal-close" data-action="close-checkout" aria-label="Fechar janela">&times;</button>
+      </div>
+      <form id="order-form" class="modal-form">
+        <div class="form-summary-pill" id="modal-order-summary">
+          Combo 10 • Kit Misto • Total: R$ 240,00
+        </div>
+
+        <div class="form-group">
+          <label for="client-name">Nome da Empresa / Responsável *</label>
+          <input type="text" id="client-name" required placeholder="Ex: Barbearia Corte Nobre">
+        </div>
+
+        <div class="form-group">
+          <label for="client-whatsapp">Seu WhatsApp para contato *</label>
+          <input type="tel" id="client-whatsapp" required placeholder="(51) 99999-9999">
+        </div>
+
+        <div class="form-group">
+          <label for="client-link">Link de Avaliação Google, @Instagram ou Chave Pix</label>
+          <textarea id="client-link" rows="3" placeholder="Cole aqui o link que será gravado nos cartões (ou envie depois pelo WhatsApp)"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Gerar Pedido no WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Web Component: Rodapé Global -->
+  <app-footer></app-footer>
+
+  <!-- Scripts Modulares -->
+  <script src="components.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
