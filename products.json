@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cartao-nfc-black-matte",
+    "name": "Cartão NFC Black Matte Premium",
+    "category": "Cartões",
+    "uxTag": "Google Maps + Pix + WhatsApp",
+    "uxSummary": "Toque rápido sem app. Ideal para balcões, profissionais e vendas diretas.",
+    "material": "PVC Premium Fosco com acabamento Soft-Touch",
+    "size": "85,6 mm x 54 mm x 0,8 mm (padrão cartão)",
+    "specs": "Chip NTAG215 (504 bytes) • Frequência 13,56 MHz • Leitura até 4 cm • Compatível Android e iPhone",
+    "details": "Personalização frente e verso com QR Code de contingência impresso. Permite atualizar o link de destino (avaliação Google Maps, chave Pix, portfólio, Instagram ou WhatsApp) sempre que precisar.",
+    "whatsappMessage": "Olá! Tenho interesse no Cartão NFC Black Matte Premium da NFC Bussines.",
+    "images": [
+      "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80"
+    ]
+  },
+  {
+    "id": "display-nfc-balcao-maps",
+    "name": "Display NFC de Balcão — Avaliações & Pix",
+    "category": "Displays",
+    "uxTag": "Mais avaliações no Google",
+    "uxSummary": "Destaque fixo em mesas e caixas para transformar clientes em avaliações 5 estrelas.",
+    "material": "Acrílico Cast de alta resistência + base estável",
+    "size": "15 cm x 10 cm x 4 cm",
+    "specs": "Chip NTAG215 duplo/otimizado • 13,56 MHz • Impressão UV de alta definição • Resistente ao uso diário",
+    "details": "Posicionado no ponto de pagamento ou atendimento, convida o cliente a aproximar o celular para avaliar o estabelecimento no Google Maps, acessar o menu/catálogo ou realizar pagamento via Pix em segundos.",
+    "whatsappMessage": "Olá! Quero saber mais sobre o Display NFC de Balcão da NFC Bussines.",
+    "images": [
+      "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80"
+    ]
+  },
+  {
+    "id": "kit-revenda-nfc-atacado",
+    "name": "Kit Revenda NFC Atacado (Lojistas & Parceiros)",
+    "category": "Atacado",
+    "uxTag": "Margem para revenda",
+    "uxSummary": "Lote pronto para agências, gráficas, designers e revendedores locais.",
+    "material": "PVC Estruturado + embalagem protetora individual",
+    "size": "Lotes de 10, 25 ou 50 unidades (85,6 mm x 54 mm)",
+    "specs": "Chip NTAG215 • 13,56 MHz • Suporte a regravação/edição de links • Pronta entrega e encomenda",
+    "details": "Desenvolvido para parceiros que desejam oferecer cartões e tags NFC aos próprios clientes finais com alta demanda recorrente em comércios, clínicas, restaurantes e prestadores de serviço.",
+    "whatsappMessage": "Olá! Gostaria de cotar o Kit Revenda NFC Atacado da NFC Bussines.",
+    "images": [
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
+    ]
+  }
+]

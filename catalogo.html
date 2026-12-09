@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Produtos NFC — NFC Bussines</title>
+  <meta name="description" content="Explore cartões, displays e kits NFC personalizados da NFC Bussines. Veja materiais, tamanhos, especificações técnicas, fotos e solicite seu orçamento." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nfcbussines.com.br/catalogo.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="NFC Bussines" />
+  <meta property="og:title" content="Catálogo de Produtos NFC — NFC Bussines" />
+  <meta property="og:description" content="Grade interativa de produtos NFC com especificações completas, múltiplas fotos e atendimento direto." />
+  <meta property="og:url" content="https://www.nfcbussines.com.br/catalogo.html" />
+
+  <!-- Dados Estruturados JSON-LD (CollectionPage / Ofertas) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://www.nfcbussines.com.br/catalogo.html#catalog",
+    "name": "Catálogo de Produtos NFC — NFC Bussines",
+    "url": "https://www.nfcbussines.com.br/catalogo.html",
+    "isPartOf": {
+      "@id": "https://www.nfcbussines.com.br/#website"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="analytics.js" defer></script>
+  <script src="components.js" defer></script>
+  <script src="catalog.js" defer></script>
+</head>
+<body>
+  <!-- Se você tiver <app-header></app-header> no components.js, ele será renderizado; caso contrário, a barra abaixo garante navegação -->
+  <app-header></app-header>
+
+  <main class="nfc-shop-section">
+    <div class="nfc-shop-header">
+      <div>
+        <span class="nfc-shop-ux-pill">Vitrine NFC Interativa</span>
+        <h1 class="nfc-shop-cta-title" style="margin-top:0.5rem;">Catálogo de Produtos NFC</h1>
+        <p class="nfc-shop-cta-desc">
+          Veja os destaques rápidos em cada card e clique em <strong>Ver mais informações</strong> para conferir material, tamanho, especificações e galeria de fotos.
+        </p>
+      </div>
+      <a
+        href="index.html"
+        class="nfc-shop-btn-secondary"
+        data-ga-event="click_back_to_home"
+        data-ga-category="navigation"
+        data-ga-label="Voltar para Landing Page"
+      >
+        ← Voltar para a Landing Page
+      </a>
+    </div>
+
+    <!-- Filtros por categoria (gerados dinamicamente pelo catalog.js) -->
+    <nav id="nfcShopFilters" class="nfc-shop-filters" aria-label="Filtrar produtos por categoria"></nav>
+
+    <!-- Grade estilo E-commerce (renderizada pelo catalog.js) -->
+    <section id="nfcShopGrid" class="nfc-shop-grid" aria-label="Grade de produtos NFC"></section>
+
+    <!-- Painel Admin Estático -->
+        <!-- Botão discreto de acesso ao Painel Admin -->
+    <div style="display:flex;justify-content:flex-end;margin-top:2.5rem;">
+      <button
+        type="button"
+        id="nfcOpenAdminLoginBtn"
+        class="nfc-shop-btn-secondary"
+        data-ga-event="open_admin_login"
+        data-ga-category="admin"
+        data-ga-label="Acesso Admin"
+      >
+        Acesso Admin
+      </button>
+    </div>
+
+    <!-- Modal de Login Admin (usuário: admin / senha: nfc123) -->
+    <div id="nfcAdminLoginModal" class="nfc-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="nfcAdminLoginTitle">
+      <div class="nfc-modal-dialog" style="max-width:420px;">
+        <button type="button" class="nfc-modal-close" data-nfc-close-admin-login aria-label="Fechar login admin">×</button>
+        <h2 id="nfcAdminLoginTitle" class="nfc-shop-cta-title">Área do Administrador</h2>
+        <p class="nfc-shop-cta-desc" style="margin-top:0.35rem;">
+          Entre com suas credenciais para gerenciar produtos e imagens.
+        </p>
+
+        <form id="nfcAdminLoginForm" class="nfc-admin-form" style="margin-top:1rem;">
+          <div class="nfc-admin-field nfc-admin-field--full">
+            <label for="nfcAdminUser">Usuário</label>
+            <input id="nfcAdminUser" name="username" type="text" required autocomplete="username" placeholder="admin" />
+          </div>
+
+          <div class="nfc-admin-field nfc-admin-field--full">
+            <label for="nfcAdminPass">Senha</label>
+            <input id="nfcAdminPass" name="password" type="password" required autocomplete="current-password" placeholder="••••••••" />
+          </div>
+
+          <div class="nfc-admin-actions">
+            <button type="submit" class="nfc-shop-btn-primary" style="width:100%;">
+              Entrar no Painel Admin
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Painel Admin Estático (Oculto para visitantes comuns; visível apenas após login) -->
+    <section id="nfcAdminPanel" class="nfc-admin-panel" aria-labelledby="nfcAdminTitle" style="display:none;margin-top:1rem;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
+        <div>
+          <h2 id="nfcAdminTitle" class="nfc-shop-cta-title">Painel Admin — Adicionar Novos Produtos e Fotos</h2>
+          <p class="nfc-shop-cta-desc">
+            Envie fotos direto do dispositivo ou informe URLs de imagem. Use <strong>Baixar products.json</strong> ou <strong>Publicar no GitHub</strong> para atualizar para todos os visitantes.
+          </p>
+        </div>
+        <button type="button" id="nfcAdminLogoutBtn" class="nfc-shop-btn-secondary">
+          Sair do Admin
+        </button>
+      </div>
+
+      <form id="nfcAdminForm" class="nfc-admin-form">
+        <div class="nfc-admin-field">
+          <label for="nfcProdName">Nome do produto *</label>
+          <input id="nfcProdName" name="name" type="text" required placeholder="Ex: Tag NFC Resinada Redonda" />
+        </div>
+
+        <div class="nfc-admin-field">
+          <label for="nfcProdCategory">Categoria</label>
+          <input id="nfcProdCategory" name="category" type="text" placeholder="Ex: Cartões, Displays, Tags, Atacado" />
+        </div>
+
+        <div class="nfc-admin-field">
+          <label for="nfcProdUxTag">Destaque UX rápido (badge no card)</label>
+          <input id="nfcProdUxTag" name="uxTag" type="text" placeholder="Ex: Avaliação Google + Pix" />
+        </div>
+
+        <div class="nfc-admin-field">
+          <label for="nfcProdMaterial">Material</label>
+          <input id="nfcProdMaterial" name="material" type="text" placeholder="Ex: PVC Fosco / Resina PU / Acrílico" />
+        </div>
+
+        <div class="nfc-admin-field">
+          <label for="nfcProdSize">Tamanho / Dimensões</label>
+          <input id="nfcProdSize" name="size" type="text" placeholder="Ex: 85,6 x 54 mm ou 35 mm diâmetro" />
+        </div>
+
+        <div class="nfc-admin-field">
+          <label for="nfcProdSpecs">Especificações técnicas</label>
+          <input id="nfcProdSpecs" name="specs" type="text" placeholder="Ex: Chip NTAG215, 13,56 MHz, Android/iOS" />
+        </div>
+
+        <div class="nfc-admin-field nfc-admin-field--full">
+          <label for="nfcProdUxSummary">Resumo curto UX (aparece na grade antes de abrir detalhes)</label>
+          <input id="nfcProdUxSummary" name="uxSummary" type="text" placeholder="Ex: Ideal para balcão, entrega rápida e sem precisar de aplicativo." />
+        </div>
+
+        <div class="nfc-admin-field nfc-admin-field--full">
+          <label for="nfcProdDetails">Descrição completa e detalhes do produto</label>
+          <textarea id="nfcProdDetails" name="details" rows="3" placeholder="Descreva aplicações, personalização, durabilidade e benefícios..."></textarea>
+        </div>
+
+        <div class="nfc-admin-field nfc-admin-field--full">
+          <label for="nfcProdFiles">Selecionar imagens do dispositivo (1 ou mais fotos)</label>
+          <input id="nfcProdFiles" name="files" type="file" accept="image/*" multiple />
+          <div id="nfcAdminFilePreview" class="nfc-modal-thumbs" aria-label="Prévia das imagens selecionadas"></div>
+        </div>
+
+        <div class="nfc-admin-field nfc-admin-field--full">
+          <label for="nfcProdImages">Links / URLs das imagens (opcional se enviou arquivo — 1 por linha ou separados por vírgula)</label>
+          <textarea id="nfcProdImages" name="images" rows="3" placeholder="https://.../foto1.jpg&#10;https://.../foto2.jpg"></textarea>
+        </div>
+
+        <div class="nfc-admin-actions">
+          <button type="submit" class="nfc-shop-btn-primary">
+            + Adicionar produto na grade
+          </button>
+          <button type="button" id="nfcDownloadJsonBtn" class="nfc-shop-btn-secondary">
+            Baixar products.json
+          </button>
+          <button type="button" id="nfcResetCatalogBtn" class="nfc-shop-btn-secondary">
+            Restaurar padrão do arquivo
+          </button>
+        </div>
+      </form>
+
+      <!-- Publicação direta via GitHub API (opcional) -->
+      <div class="nfc-admin-form" style="margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid var(--nfc-shop-border);">
+        <div class="nfc-admin-field nfc-admin-field--full">
+          <label for="nfcGithubToken">Publicação direta no GitHub (opcional — Token com permissão Contents Read &amp; Write em techsolutionsrg/Nfcbussines)</label>
+          <input id="nfcGithubToken" type="password" placeholder="ghp_seu_token_aqui (não fica salvo no código)" autocomplete="off" />
+        </div>
+        <div class="nfc-admin-actions">
+          <button type="button" id="nfcPublishGithubBtn" class="nfc-shop-btn-secondary">
+            Publicar products.json no GitHub
+          </button>
+          <span id="nfcAdminStatus" class="nfc-shop-ux-summary" style="align-self:center;"></span>
+        </div>
+      </div>
+
+      <!-- Lista de produtos cadastrados para remoção rápida -->
+      <div id="nfcAdminProductList" class="nfc-spec-list" style="margin-top:1.5rem;"></div>
+    </section>
+
+  </main>
+
+  <!-- Modal Completo de Detalhes do Produto -->
+  <div id="nfcProductModal" class="nfc-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="nfcModalTitle">
+    <div class="nfc-modal-dialog">
+      <button type="button" class="nfc-modal-close" data-nfc-close-modal aria-label="Fechar detalhes do produto">×</button>
+
+      <div class="nfc-modal-grid">
+        <div>
+          <img id="nfcModalMainImg" src="" alt="" class="nfc-modal-main-img" />
+          <div id="nfcModalThumbs" class="nfc-modal-thumbs" aria-label="Mais fotos do produto"></div>
+        </div>
+
+        <div>
+          <span id="nfcModalCategory" class="nfc-shop-ux-pill"></span>
+          <h2 id="nfcModalTitle" class="nfc-shop-cta-title" style="margin-top:0.5rem;"></h2>
+          <p id="nfcModalDetails" class="nfc-shop-ux-summary" style="margin-top:0.5rem;"></p>
+
+          <div class="nfc-spec-list">
+            <div class="nfc-spec-box">
+              <span class="nfc-spec-label">Material</span>
+              <span id="nfcModalMaterial" class="nfc-spec-value"></span>
+            </div>
+            <div class="nfc-spec-box">
+              <span class="nfc-spec-label">Tamanho</span>
+              <span id="nfcModalSize" class="nfc-spec-value"></span>
+            </div>
+            <div class="nfc-spec-box nfc-admin-field--full">
+              <span class="nfc-spec-label">Especificações Técnicas</span>
+              <span id="nfcModalSpecs" class="nfc-spec-value"></span>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1rem;">
+            <a
+              id="nfcModalWhatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nfc-shop-btn-primary"
+              data-ga-event="click_product_whatsapp"
+              data-ga-category="conversion"
+              data-ga-label="Solicitar produto via WhatsApp"
+            >
+              Solicitar / Orçar no WhatsApp
+            </a>
+            <button type="button" class="nfc-shop-btn-secondary" data-nfc-close-modal>
+              Fechar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <app-footer></app-footer>
+</body>
+</html>
