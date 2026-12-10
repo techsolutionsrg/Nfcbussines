@@ -5,7 +5,7 @@
   const ADMIN_AUTH_KEY = 'nfc_bussines_admin_auth_v1';
   const ADMIN_USER = 'admin';
   const ADMIN_PASS = 'nfc123';
-  const DEFAULT_WHATSAPP = '5551999999999'; // Troque para o WhatsApp da NFC Bussines (DDI+DDD+Número)
+  const DEFAULT_WHATSAPP = '555195913358'; // Troque para o WhatsApp da NFC Bussines (DDI+DDD+Número)
   const GITHUB_OWNER = 'techsolutionsrg';
   const GITHUB_REPO = 'Nfcbussines';
   const GITHUB_FILE_PATH = 'products.json';
@@ -22,7 +22,7 @@
       size: '85,6 mm x 54 mm x 0,8 mm (padrão cartão)',
       specs: 'Chip NTAG215 • 13,56 MHz • Compatível Android e iPhone',
       details: 'Personalização com QR Code de contingência e atualização de destino sempre que precisar.',
-      whatsappMessage: 'Olá! Tenho interesse no Cartão NFC Black Matte Premium.',
+      whatsappMessage: 'Olá! Tenho interesse no Cartão NFC que vi na galeria de produtos.',
       images: [
         'https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=80',
         'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80'
