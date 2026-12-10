@@ -40,6 +40,56 @@
     }
   }
   </script>
+  
+  <!-- SEO Essencial & Canonical -->
+<meta name="description" content="NFC Bussines (NBS Tecnologia): cartões, displays e soluções NFC inteligentes para avaliações no Google Maps, Pix, WhatsApp e Instagram. Atacado e varejo." />
+<meta name="keywords" content="NFC Bussines, cartão NFC, display NFC, avaliação Google Maps NFC, cartão digital Pix, revenda NFC atacado, NBS Tecnologia" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.nfcbussines.com.br/" />
+
+<!-- Open Graph / Redes Sociais -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="NFC Bussines" />
+<meta property="og:title" content="NFC Bussines — Soluções NFC Inteligentes para Negócios" />
+<meta property="og:description" content="Aproxime e conecte clientes ao Google Maps, Pix, WhatsApp e redes sociais com produtos NFC personalizados." />
+<meta property="og:url" content="https://www.nfcbussines.com.br/" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NFC Bussines — Soluções NFC Inteligentes" />
+<meta name="twitter:description" content="Cartões e displays NFC para negócios e revendedores." />
+
+<!-- Dados Estruturados JSON-LD (SEO para Motores de Busca) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.nfcbussines.com.br/#organization",
+      "name": "NFC Bussines",
+      "alternateName": "NBS Tecnologia",
+      "url": "https://www.nfcbussines.com.br/",
+      "description": "Soluções e produtos NFC personalizados para negócios locais, profissionais e revendedores."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.nfcbussines.com.br/#website",
+      "url": "https://www.nfcbussines.com.br/",
+      "name": "NFC Bussines",
+      "publisher": {
+        "@id": "https://www.nfcbussines.com.br/#organization"
+      },
+      "inLanguage": "pt-BR"
+    }
+  ]
+}
+</script>
+
+<!-- Google Analytics 4 -->
+<script src="analytics.js" defer></script>
+
 </head>
 <body>
   <!-- Web Component: Cabeçalho Global -->
@@ -324,6 +374,29 @@
       </form>
     </div>
   </div>
+  
+  <!-- Nova Aba / Página Dedicada: Informações e Botão de Acesso ao Catálogo -->
+<section id="aba-produtos" class="nfc-shop-cta-band" aria-labelledby="nfcTabHeading">
+  <div class="nfc-shop-cta-content">
+    <span class="nfc-shop-ux-pill">Nova Aba • Catálogo Interativo</span>
+    <h2 id="nfcTabHeading" class="nfc-shop-cta-title" style="margin-top:0.5rem;">
+      Explore Nossa Grade de Produtos NFC
+    </h2>
+    <p class="nfc-shop-cta-desc">
+      Acesse a aba dedicada de produtos para comparar modelos com informações rápidas na grade e abrir a ficha completa com múltiplas fotos, material, tamanho, especificações técnicas e detalhes.
+    </p>
+  </div>
+  <a
+    href="catalogo.html"
+    class="nfc-shop-btn-primary"
+    data-ga-event="open_products_tab"
+    data-ga-category="navigation"
+    data-ga-label="Acessar Aba de Produtos NFC"
+  >
+    Abrir Aba de Produtos
+  </a>
+</section>
+
 
   <!-- Web Component: Rodapé Global -->
   <app-footer></app-footer>
