@@ -1,0 +1,51 @@
+.ctaBand {
+  position: relative;
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+  border-top: 1px solid var(--border);
+  background:
+    radial-gradient(640px 340px at 50% 0%, rgba(255, 106, 0, 0.2), transparent 70%),
+    linear-gradient(180deg, #1a222d 0%, #151b23 100%);
+}
+
+.ctaInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+  text-align: center;
+}
+
+.ctaTitle {
+  max-width: 22ch;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.35rem + 2vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.ctaLead {
+  max-width: 56ch;
+  color: var(--text-soft);
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.ctaActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+  max-width: 420px;
+}
+
+@media (min-width: 560px) {
+  .ctaActions {
+    max-width: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

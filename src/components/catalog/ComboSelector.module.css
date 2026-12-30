@@ -1,0 +1,439 @@
+.selector {
+  min-width: 0;
+  padding: clamp(1rem, 2.4vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: 26px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+  box-shadow: var(--shadow-card);
+}
+
+.sizeTabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.3rem;
+  padding: 0.32rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(8, 12, 18, 0.32);
+}
+
+.sizeTab {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+  padding: 0.5rem 0.25rem;
+  border-radius: 12px;
+  color: var(--text-soft);
+  line-height: 1.2;
+  transition:
+    background-color var(--transition),
+    color var(--transition),
+    box-shadow var(--transition);
+}
+
+.sizeTab strong {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sizeTab small {
+  color: var(--muted);
+  font-size: 0.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.sizeTab:hover {
+  background: rgba(255, 255, 255, 0.055);
+  color: var(--text);
+}
+
+.sizeTabActive,
+.sizeTabActive:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: 0 10px 22px -12px rgba(255, 106, 0, 0.8);
+}
+
+.sizeTabActive small,
+.sizeTabActive:hover small {
+  color: rgba(23, 27, 33, 0.78);
+}
+
+.optionsHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.05rem;
+  margin-bottom: 0.65rem;
+}
+
+.optionsTitle {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.selectionCounter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 0.22rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  color: var(--text-soft);
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.selectionCounterFull {
+  border-color: rgba(255, 106, 0, 0.4);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.option {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 48px;
+  padding: 0.42rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(8, 12, 18, 0.24);
+  color: var(--text-soft);
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: left;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--accent-border);
+  background: rgba(255, 106, 0, 0.07);
+  color: var(--text);
+}
+
+.option:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.optionSelected,
+.optionSelected:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: rgba(255, 106, 0, 0.14);
+  color: var(--text);
+}
+
+.optionIcon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+}
+
+.optionLabel {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow-wrap: anywhere;
+}
+
+.optionDot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.optionCheck {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  color: var(--muted);
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    color var(--transition);
+}
+
+.optionSelected .optionCheck {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.helper {
+  min-height: 2.6em;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.helperWarning {
+  color: #ffc58f;
+}
+
+/* Resultado ------------------------------------------------------------ */
+
+.result {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 150px;
+  margin-top: 0.35rem;
+  padding: 0.8rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: 20px;
+  background: rgba(8, 12, 18, 0.25);
+  animation: resultIn 0.35s var(--ease-out) both;
+}
+
+.resultMatched {
+  border-style: solid;
+  border-color: rgba(255, 106, 0, 0.4);
+  background: linear-gradient(135deg, rgba(255, 106, 0, 0.13), rgba(255, 255, 255, 0.03));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.resultMedia {
+  width: 92px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  background: #ece2d5;
+}
+
+.resultMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.resultInfo {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.resultKicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  color: var(--accent);
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.resultKicker svg {
+  flex: 0 0 auto;
+}
+
+.resultName {
+  margin-top: 0.28rem;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(0.86rem, 0.82rem + 0.25vw, 0.98rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.resultMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.55rem;
+  margin-top: 0.3rem;
+}
+
+.resultPrice {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.resultPerPlate {
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.resultActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.resultActions :global(.btn) {
+  min-height: 38px;
+  padding-inline: 0.7rem;
+  font-size: 0.74rem;
+}
+
+.placeholder {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.placeholderIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  border: 1px dashed var(--border-strong);
+  border-radius: 15px;
+  color: var(--accent);
+}
+
+.placeholderText {
+  min-width: 0;
+  flex: 1 1 160px;
+}
+
+.placeholderText strong {
+  display: block;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.placeholderText span {
+  display: block;
+  margin-top: 0.22rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.progress {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.28rem;
+  margin-left: auto;
+}
+
+.progress span {
+  width: 16px;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.13);
+  transition: background-color var(--transition);
+}
+
+.progressOn {
+  background: var(--accent) !important;
+  box-shadow: 0 0 10px rgba(255, 106, 0, 0.45);
+}
+
+@keyframes resultIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 390px) {
+  .option {
+    gap: 0.3rem;
+    padding-inline: 0.42rem;
+    font-size: 0.74rem;
+  }
+
+  .optionDot {
+    display: none;
+  }
+
+  .optionCheck {
+    width: 18px;
+    height: 18px;
+  }
+
+  .result {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .resultMedia {
+    width: 100%;
+    max-height: 130px;
+  }
+}
+
+@media (min-width: 520px) {
+  .options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .resultMedia {
+    width: 126px;
+  }
+
+  .result {
+    gap: 1rem;
+    padding: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .result {
+    animation: none;
+  }
+}

@@ -1,0 +1,72 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex: 0 0 auto;
+  border-radius: 14px;
+  line-height: 1;
+  transition: opacity var(--transition);
+}
+
+.logo:hover {
+  opacity: 0.92;
+}
+
+.mark {
+  position: relative;
+  display: block;
+  width: var(--logo-size, 42px);
+  height: var(--logo-size, 42px);
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: calc(var(--logo-size, 42px) * 0.29);
+  background: #fbfaf7;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.18),
+    0 10px 22px -10px rgba(255, 106, 0, 0.55);
+}
+
+.mark img {
+  position: absolute;
+  top: calc(var(--logo-size, 42px) * -0.4);
+  left: calc(var(--logo-size, 42px) * -0.57);
+  width: calc(var(--logo-size, 42px) * 2.19);
+  max-width: none;
+  height: auto;
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.14rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.wordmark strong {
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.tagline {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.compact .tagline {
+  display: none;
+}
+
+@media (max-width: 359px) {
+  .wordmark {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,239 @@
+.section {
+  position: relative;
+  padding-block: var(--section-pad);
+  border-top: 1px solid var(--border);
+  background:
+    radial-gradient(640px 400px at 85% 20%, rgba(66, 133, 244, 0.1), transparent 68%),
+    var(--bg-soft);
+}
+
+.layout {
+  display: grid;
+  gap: clamp(2.2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.intro {
+  min-width: 0;
+}
+
+.lead {
+  max-width: 54ch;
+  margin-top: 1rem;
+  color: var(--text-soft);
+  font-size: clamp(0.96rem, 0.92rem + 0.22vw, 1.08rem);
+  line-height: 1.75;
+}
+
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin-top: 1.2rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid rgba(245, 185, 66, 0.3);
+  border-radius: var(--radius-pill);
+  background: rgba(245, 185, 66, 0.08);
+  color: #f5b942;
+}
+
+.stars span {
+  margin-left: 0.35rem;
+  color: var(--text-soft);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.6rem;
+}
+
+/* Opções --------------------------------------------------------------- */
+
+.options {
+  display: grid;
+  gap: 1rem;
+}
+
+.option {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: linear-gradient(165deg, #283342 0%, #1d2632 100%);
+  box-shadow: 0 26px 54px -36px rgba(0, 0, 0, 0.8);
+  transition:
+    transform 0.4s var(--ease-out),
+    border-color 0.4s var(--ease-out);
+}
+
+.option:hover {
+  border-color: rgba(66, 133, 244, 0.5);
+  transform: translateY(-4px);
+}
+
+.optionMedia {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #ece2d5;
+}
+
+.optionMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-out);
+}
+
+.option:hover .optionMedia img {
+  transform: scale(1.05);
+}
+
+.optionBadge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.34rem 0.62rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-pill);
+  background: rgba(17, 23, 31, 0.82);
+  color: var(--text);
+  font-size: 0.64rem;
+  font-weight: 800;
+  line-height: 1.2;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.optionBadge svg {
+  color: #6fa8ff;
+}
+
+.optionBody {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding: 1rem 1.05rem 1.1rem;
+}
+
+.optionTitle {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1rem + 0.3vw, 1.22rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.03em;
+}
+
+.optionText {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.6;
+}
+
+.optionLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  align-self: flex-start;
+  margin-top: 0.85rem;
+  color: #8db8ff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  transition: color var(--transition);
+}
+
+.optionLink svg {
+  transition: transform var(--transition);
+}
+
+.optionLink:hover {
+  color: #b7d1ff;
+}
+
+.optionLink:hover svg {
+  transform: translateX(3px);
+}
+
+.steps {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 1.1rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border);
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-soft);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.stepDot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(66, 133, 244, 0.4);
+  border-radius: 50%;
+  background: rgba(66, 133, 244, 0.12);
+  color: #8db8ff;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  font-weight: 700;
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--muted-2);
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+
+.note svg {
+  flex: 0 0 auto;
+  margin-top: 0.18rem;
+  color: var(--muted);
+}
+
+@media (min-width: 560px) {
+  .options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .option:hover {
+    transform: none;
+  }
+
+  .optionMedia img {
+    transition: none;
+  }
+}

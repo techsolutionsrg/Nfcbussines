@@ -1,0 +1,353 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h);
+  border-bottom: 1px solid transparent;
+  background: rgba(28, 35, 46, 0.82);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
+}
+
+.header::after {
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 106, 0, 0.4), transparent);
+  opacity: 0.65;
+  content: '';
+  pointer-events: none;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 100%;
+}
+
+.logo {
+  --logo-size: 38px;
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: 0.2rem;
+  margin-left: auto;
+}
+
+.navLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 0.9rem;
+  border-radius: var(--radius-pill);
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  transition:
+    color var(--transition),
+    background-color var(--transition);
+}
+
+.navLink:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+.navLinkActive {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.navLinkActive:hover {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.cartButton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 42px;
+  padding: 0 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 800;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition),
+    transform var(--transition);
+}
+
+.cartButton:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.cartButton svg {
+  width: 19px;
+  height: 19px;
+  color: var(--accent);
+}
+
+.cartLabel {
+  display: none;
+}
+
+.cartCount {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 0.3rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text);
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
+}
+
+.menuButton:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.menuButton svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* --------------------------------------------------------------------------
+   Menu mobile (drawer)
+   -------------------------------------------------------------------------- */
+
+.menuLayer {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+}
+
+.menuBackdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(7, 10, 15, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  cursor: default;
+  animation: menuFade 0.25s var(--ease-out) both;
+}
+
+.drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  width: min(88vw, 390px);
+  flex-direction: column;
+  gap: 1.4rem;
+  padding: calc(1.15rem + env(safe-area-inset-top)) 1.25rem
+    calc(1.35rem + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  border-left: 1px solid var(--border-strong);
+  background:
+    radial-gradient(400px 260px at 100% 0%, rgba(255, 106, 0, 0.16), transparent 70%),
+    linear-gradient(180deg, #232d3b 0%, #181f29 100%);
+  box-shadow: -28px 0 70px rgba(0, 0, 0, 0.55);
+  animation: menuSlide 0.34s var(--ease-out) both;
+}
+
+.drawer:focus {
+  outline: none;
+}
+
+.drawerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.drawerClose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+}
+
+.drawerClose:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.drawerClose svg {
+  width: 22px;
+  height: 22px;
+}
+
+.drawerNav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.35rem;
+}
+
+.drawerLink {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-height: 58px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-soft);
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  transition:
+    color var(--transition),
+    padding-left var(--transition);
+}
+
+.drawerLink:hover {
+  padding-left: 0.35rem;
+  color: var(--text);
+}
+
+.drawerLinkActive {
+  color: var(--accent);
+}
+
+.drawerIndex {
+  width: 1.5rem;
+  flex: 0 0 auto;
+  color: var(--accent);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.drawerLinkArrow {
+  width: 18px;
+  height: 18px;
+  margin-left: auto;
+  color: var(--muted-2);
+}
+
+.drawerFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: auto;
+}
+
+.drawerNote {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+@keyframes menuFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes menuSlide {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 359px) {
+  .logo {
+    --logo-size: 34px;
+  }
+
+  .cartButton {
+    padding: 0 0.65rem;
+  }
+}
+
+@media (min-width: 560px) {
+  .cartLabel {
+    display: inline;
+  }
+}
+
+@media (min-width: 960px) {
+  .logo {
+    --logo-size: 42px;
+  }
+
+  .desktopNav {
+    display: flex;
+  }
+
+  .menuButton {
+    display: none;
+  }
+
+  .actions {
+    margin-left: 0.65rem;
+  }
+
+  .cartButton {
+    padding: 0 0.95rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menuBackdrop,
+  .drawer {
+    animation: none;
+  }
+}

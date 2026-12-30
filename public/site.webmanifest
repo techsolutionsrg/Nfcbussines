@@ -1,0 +1,19 @@
+{
+  "name": "NFC Bussines",
+  "short_name": "NFC Bussines",
+  "description": "Placas NFC para Google, WhatsApp, Instagram, PIX e Wi-Fi.",
+  "lang": "pt-BR",
+  "start_url": "/Nfcbussines/",
+  "scope": "/Nfcbussines/",
+  "display": "standalone",
+  "background_color": "#1c232e",
+  "theme_color": "#1c232e",
+  "icons": [
+    {
+      "src": "/Nfcbussines/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

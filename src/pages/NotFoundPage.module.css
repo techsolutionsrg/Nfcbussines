@@ -1,0 +1,108 @@
+.page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-block: clamp(3.5rem, 9vw, 7rem);
+  overflow: clip;
+}
+
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: min(92vw, 680px);
+  height: min(92vw, 680px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 106, 0, 0.18), transparent 66%);
+  filter: blur(20px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: center;
+}
+
+.code {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 3rem + 9vw, 9rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.code svg {
+  width: clamp(2.2rem, 1.5rem + 3.5vw, 4rem);
+  height: clamp(2.2rem, 1.5rem + 3.5vw, 4rem);
+  color: var(--accent);
+}
+
+.title {
+  max-width: 22ch;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 1.25rem + 1.6vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+.text {
+  max-width: 52ch;
+  color: var(--text-soft);
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 0.75rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.25rem;
+  margin-top: 1.35rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 32px;
+  color: var(--text-soft);
+  transition: color var(--transition);
+}
+
+.links a:hover {
+  color: var(--accent);
+}
+
+@media (min-width: 560px) {
+  .actions {
+    max-width: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
